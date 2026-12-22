@@ -1,1 +1,1 @@
-{"name":"Galaxy Retro","short_name":"Galaxy Retro","start_url":"./index.html","display":"standalone","background_color":"#090b20","theme_color":"#090b20","orientation":"landscape"}
+{"name": "Galaxy Retro", "short_name": "Galaxy Retro", "start_url": "./index.html", "display": "standalone", "background_color": "#080d21", "theme_color": "#080d21", "orientation": "landscape", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
